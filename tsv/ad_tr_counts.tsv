@@ -1,0 +1,7 @@
+Sample:	Lymphocytes/FSC-W, SSC-A subset/CD45_1, GFP subset/DN/NK11+ | Count	Lymphocytes/FSC-W, SSC-A subset/CD45_1, GFP subset/DN/NK11-/GATA3hi | Count	Lymphocytes/FSC-W, SSC-A subset/CD45_1, GFP subset/DN/NK11-/RORgt+ | Count	Lymphocytes/FSC-W, SSC-A subset/CD45_1, GFP subset/DN | Count	SAMPLE ID
+st1_Tube_001_001.fcs	1.00	0	1.00	12.0	si_id2hoxb4_1
+st1_Tube_002_002.fcs	4535	746	1007	8948	si_ilcp_1
+st1_Tube_003_003.fcs	5445	2429	1413	13015	si_ilcp_2
+st1_Tube_004_004.fcs	5040	2068	562	11225	si_ilcp_3
+st1_Tube_005_005.fcs	4966	3060	1659	13867	si_ilcp_4
+st1_Tube_006_006.fcs	3459	295	346	5454	si_ilcp_5
